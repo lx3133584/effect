@@ -1,5 +1,12 @@
 # @effect/atom-vue
 
+## 4.2.2
+
+### Patch Changes
+
+- Updated dependencies [[`5f67e3f`](https://github.com/Effect-TS/effect/commit/5f67e3fc02de3ff52cc1542a216a6200ebc819b0), [`5f904f6`](https://github.com/Effect-TS/effect/commit/5f904f6c278eaea14020c2b302f751a01f59c881), [`4b5820b`](https://github.com/Effect-TS/effect/commit/4b5820b0734d067e861e6b64d889211b0ea0a188)]:
+  - effect@4.2.2
+
 ## 4.2.1
 
 ### Patch Changes

@@ -1,5 +1,20 @@
 # effect
 
+## 4.2.2
+
+### Thanks to these issue reporters
+
+- @PlagueFPS for [#11674](https://github.com/Effect-TS/effect/issues/11674)
+- @austeane for [#11671](https://github.com/Effect-TS/effect/issues/11671)
+
+### Patch Changes
+
+- [#11679](https://github.com/Effect-TS/effect/pull/11679) [`5f67e3f`](https://github.com/Effect-TS/effect/commit/5f67e3fc02de3ff52cc1542a216a6200ebc819b0) - Fix `HtmlServerVite` dev page requests failing with HTTP 500 when a plugin such as `@cloudflare/vite-plugin` runs the `ssr` environment.
+
+- [#11681](https://github.com/Effect-TS/effect/pull/11681) [`5f904f6`](https://github.com/Effect-TS/effect/commit/5f904f6c278eaea14020c2b302f751a01f59c881) - `Component.provide` with only Layers no longer bundles the code that restores hosted providers' saved state.
+
+- [#11661](https://github.com/Effect-TS/effect/pull/11661) [`4b5820b`](https://github.com/Effect-TS/effect/commit/4b5820b0734d067e861e6b64d889211b0ea0a188) - Server rendering ignores `Command.interrupt`, and no longer reports Commands marked with the new `Command.skipOnServer` as `ServerCommandIssued`. `skipOnRestore`, `withParentSpan` and `afterRefetch` now accept Commands that never succeed.
+
 ## 4.2.1
 
 ### Thanks to these issue reporters
